@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Zarządzanie zadaniami</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>TaskFlow</h1>
+        <p>Twoje zadania pod kontrolą</p>
+    </header>
+
+    <main class="container">
+
+        <section class="summary">
+            <div class="summary-card">
+                <h3>Wszystkie zadania</h3>
+                <p id="totalTasks">0</p>
+            </div>
+
+            <div class="summary-card">
+                <h3>Wykonane</h3>
+                <p id="completedTasks">0</p>
+            </div>
+
+            <div class="summary-card">
+                <h3>Do wykonania</h3>
+                <p id="pendingTasks">0</p>
+            </div>
+        </section>
+
+        <section class="task-form">
+            <h2>Dodaj nowe zadanie</h2>
+
+            <input type="text" id="taskInput"
+                placeholder="Wpisz nazwę zadania">
+
+            <select id="priorityInput">
+                <option value="Niski">Niski priorytet</option>
+                <option value="Średni">Średni priorytet</option>
+                <option value="Wysoki">Wysoki priorytet</option>
+            </select>
+
+            <button id="addTaskButton">Dodaj zadanie</button>
+        </section>
+
+        <section class="tasks">
+            <h2>Moje zadania</h2>
+
+            <div class="filters">
+                <button data-filter="all">Wszystkie</button>
+                <button data-filter="pending">Do wykonania</button>
+                <button data-filter="completed">Wykonane</button>
+            </div>
+
+            <ul id="taskList"></ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>TaskFlow © 2026 | Projekt edukacyjny</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
